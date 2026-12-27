@@ -1,4 +1,7 @@
 
+![Screenshot](media/screenshot-1.png)
+
+
 # Day 4 - Advanced Customer Behaviour Clustering
 
 An interactive machine learning application that discovers customer behaviour patterns using K-Means and DBSCAN clustering.
